@@ -32,19 +32,25 @@ I work toward systems that can perceive, decide, and act in the physical world. 
 **Jian Zhang\***, Shijie Zhou\*, Bangya Liu\*, Achuta Kadambi, Zhiwen Fan · _CVPR 2026_<br>
 [Code](https://github.com/jzh15/SpatialStack) · [Project](https://spatial-stack.github.io/) · [Model](https://huggingface.co/Journey9ni/SpatialStack-Qwen3.5-4B) · [Data](https://huggingface.co/datasets/Journey9ni/SpatialStackData)
 
-**[VLM-3R: Vision-Language Models Augmented with Instruction-Aligned 3D Reconstruction](https://arxiv.org/abs/2505.20279)**<br>
-Zhiwen Fan\*, **Jian Zhang\***, et al. · _CVPR 2026_<br>
+**[VLM-3R: Vision-Language Models Augmented with Instruction-Aligned 3D Reconstruction](https://openaccess.thecvf.com/content/CVPR2026/html/Fan_VLM-3R_Vision-Language_Models_Augmented_with_Instruction-Aligned_3D_Reconstruction_CVPR_2026_paper.html)**<br>
+Zhiwen Fan\*, **Jian Zhang\***, Renjie Li, Junge Zhang, Runjin Chen, Hezhen Hu, Kevin Wang, Peihao Wang, Huaizhi Qu, Shijie Zhou, Dilin Wang, Zhicheng Yan, Hongyu Xu, Justin Theiss, Tianlong Chen, Jiachen Li, Zhengzhong Tu, Zhangyang Wang, Rakesh Ranjan · _CVPR 2026_<br>
 [Code](https://github.com/VITA-Group/VLM-3R) · [Project](https://vlm-3r.github.io/)
 
 **[Large Spatial Model: End-to-end Unposed Images to Semantic 3D](https://arxiv.org/abs/2410.18956)**<br>
-Zhiwen Fan\*, **Jian Zhang\***, et al. · _NeurIPS 2024_<br>
+Zhiwen Fan\*, **Jian Zhang\***, Wenyan Cong, Peihao Wang, Renjie Li, Kairun Wen, Shijie Zhou, Achuta Kadambi, Zhangyang Wang, Danfei Xu, Boris Ivanovic, Marco Pavone, Yue Wang · _NeurIPS 2024_<br>
 [Code](https://github.com/NVlabs/LSM) · [Project](https://largespatialmodel.github.io/)
 
 Also co-author of:
 
-- [Thinking in Dynamics: How Multimodal Large Language Models Perceive, Track, and Reason Dynamics in Physical 4D World](https://arxiv.org/abs/2603.12746) · _CVPR 2026_ · [Code](https://github.com/Dynamics-X/Thinking-in-Dynamics) · [Project](https://dyn-bench.github.io/)
-- [DynamicVerse: A Physically-Aware Multimodal Framework for 4D World Modeling](https://arxiv.org/abs/2512.03000) · _NeurIPS 2025_ · [Code](https://github.com/Dynamics-X/DynamicVerse) · [Project](https://dynamic-verse.github.io/)
-- [InstantSplat: Sparse-view Gaussian Splatting in Seconds](https://arxiv.org/abs/2403.20309) · _arXiv 2024_ · [Code](https://github.com/NVlabs/InstantSplat) · [Project](https://instantsplat.github.io/)
+- [Thinking in Dynamics: How Multimodal Large Language Models Perceive, Track, and Reason Dynamics in Physical 4D World](https://arxiv.org/abs/2603.12746)<br>
+  Yuzhi Huang\*, Kairun Wen\*, Rongxin Gao\*, Dongxuan Liu, Yibin Lou, Jie Wu, Jing Xu, **Jian Zhang**, Zheng Yang, Yunlong Lin, Chenxin Li, Panwang Pan, Junbin Lu, Jingyan Jiang, Xinghao Ding, Yue Huang, Zhi Wang · _CVPR 2026_<br>
+  [Code](https://github.com/Dynamics-X/Thinking-in-Dynamics) · [Project](https://dyn-bench.github.io/)
+- [DynamicVerse: A Physically-Aware Multimodal Framework for 4D World Modeling](https://arxiv.org/abs/2512.03000)<br>
+  Kairun Wen\*, Yuzhi Huang\*, Runyu Chen, Hui Zheng, Yunlong Lin, Panwang Pan, Chenxin Li, Wenyan Cong, **Jian Zhang**, Junbin Lu, Chenguo Lin, Dilin Wang, Zhicheng Yan, Hongyu Xu, Justin Theiss, Yue Huang, Xinghao Ding, Rakesh Ranjan, Zhiwen Fan · _NeurIPS 2025_<br>
+  [Code](https://github.com/Dynamics-X/DynamicVerse) · [Project](https://dynamic-verse.github.io/)
+- [InstantSplat: Sparse-view Gaussian Splatting in Seconds](https://arxiv.org/abs/2403.20309)<br>
+  Zhiwen Fan\*, Wenyan Cong\*, Kairun Wen\*, Kevin Wang, **Jian Zhang**, Xinghao Ding, Danfei Xu, Boris Ivanovic, Marco Pavone, Georgios Pavlakos, Zhangyang Wang, Yue Wang · _arXiv 2024_<br>
+  [Code](https://github.com/NVlabs/InstantSplat) · [Project](https://instantsplat.github.io/) (also credits Zihao Zhu)
 
 Full list on [Google Scholar](https://scholar.google.com/citations?user=qBNtBsAAAAAJ).
 
