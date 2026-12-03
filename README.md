@@ -1,6 +1,6 @@
-<img src="jian_zhang.jpg" alt="Jian Zhang" width="150" align="right">
-
 # Jian Zhang (张舰)
+
+<img src="jian_zhang.jpg" alt="Jian Zhang" width="150" align="right">
 
 Ph.D. student at **Texas A&M University** · [PHAI Lab](https://phai-lab.github.io/) · Advisor: [Zhiwen Fan](https://zhiwenfan.github.io/)
 
