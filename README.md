@@ -17,7 +17,7 @@ I work toward systems that can perceive, decide, and act in the physical world. 
 
 <table>
 <tr>
-<td width="210" valign="middle"><a href="https://spatial-stack.github.io/"><img src="assets/spatialstack.gif" width="210" alt="SpatialStack"></a></td>
+<td width="210" valign="middle"><a href="https://spatial-stack.github.io/"><img src="https://jzh15.github.io/assets/img/publication_preview/spatialstack.gif?v=3" width="210" alt="SpatialStack"></a></td>
 <td valign="top">
 
 **[SpatialStack: Layered Geometry-Language Fusion for 3D VLM Spatial Reasoning](https://arxiv.org/abs/2603.27437)**<br>
@@ -30,7 +30,7 @@ I work toward systems that can perceive, decide, and act in the physical world. 
 </td>
 </tr>
 <tr>
-<td width="210" valign="middle"><a href="https://vlm-3r.github.io/"><img src="assets/vlm3r.gif" width="210" alt="VLM-3R"></a></td>
+<td width="210" valign="middle"><a href="https://vlm-3r.github.io/"><img src="https://jzh15.github.io/assets/img/publication_preview/vlm3r.gif?v=3" width="210" alt="VLM-3R"></a></td>
 <td valign="top">
 
 **[VLM-3R: Vision-Language Models Augmented with Instruction-Aligned 3D Reconstruction](https://openaccess.thecvf.com/content/CVPR2026/html/Fan_VLM-3R_Vision-Language_Models_Augmented_with_Instruction-Aligned_3D_Reconstruction_CVPR_2026_paper.html)**<br>
