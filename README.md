@@ -17,6 +17,19 @@ I work toward systems that can perceive, decide, and act in the physical world. 
 
 <table>
 <tr>
+<td width="210" valign="middle"><a href="https://phai-lab.github.io/ViewNext/"><img src="https://jzh15.github.io/assets/img/publication_preview/viewnext.gif" width="210" alt="ViewNeXt"></a></td>
+<td valign="top">
+
+**[ViewNeXt: Diffusion-Based View Synthesis Revisited](https://arxiv.org/abs/2612.06207)**<br>
+**Jian Zhang\***, Bangya Liu\*, Nuo Chen, Hao Wang, Sisong Bei, Xinyu Gong, Gordon Wetzstein, Yipeng Wang, Zhiwen Fan
+
+**arXiv 2026**<br>
+<a href="https://github.com/phai-lab/ViewNext"><img src="https://img.shields.io/github/stars/phai-lab/ViewNext?style=flat-square&logo=github&label=Stars&color=e3b341" height="18" alt="GitHub stars"></a><br>
+[Code](https://github.com/phai-lab/ViewNext) · [Project](https://phai-lab.github.io/ViewNext/) · [Model](https://huggingface.co/Journey9ni/ViewNeXt) · [Demo](https://huggingface.co/spaces/Journey9ni/ViewNeXt) · [Video](https://jzh15.github.io/assets/video/ViewNeXt.mp4)
+
+</td>
+</tr>
+<tr>
 <td width="210" valign="middle"><a href="https://spatial-stack.github.io/"><img src="https://jzh15.github.io/assets/img/publication_preview/spatialstack.gif?v=3" width="210" alt="SpatialStack"></a></td>
 <td valign="top">
 
